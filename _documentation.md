@@ -6,7 +6,7 @@ ngNavigation provides a minimalistic API allowing you to easily navigate between
 
 `.init` Initializes the ngNavigation service, registering a listener to route changes. This should be called before you make other calls to ngNavigation.
 
-Route changes can be with through `href|ng-href` links in the view, `$location.path` calls via Angular, or `routeTo` calls through the `ngNavigation` API.
+Route changes can occur via `href|ng-href` links in the view, `$location.path` calls via Angular, or `routeTo` calls through the `ngNavigation` API.
 
 The `.init` method takes an optional argument, `options` in the form:
 
