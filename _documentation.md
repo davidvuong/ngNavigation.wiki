@@ -31,7 +31,7 @@ In addition,
 `.routeTo` allows clients to route to a new page in your app. The method takes in 2 arguments. The first is the url to route to and the second is an object in the form:
 
 ```js
-{ params: {}, clearStack: false };
+{ params: {}, clearStack: false, ignoreBackRoute: false };
 ```
 
 For example:
@@ -42,7 +42,7 @@ $scope.routeToHome = function () {
 };
 ```
 
-Sometimes you need additional query params when routing, you can do that in two ways:
+Sometimes you need additional query params when routing, you can do that in a few ways:
 
 ```js
 // The first method is to just have it in the url.
@@ -60,6 +60,16 @@ ngNavigation.routeTo('/accounts?tab=details', options);
 `.routeTo` can also be called with `options = { clearStack: true }`. This is useful when you want to clear the route history before or after routing.
 
 For example, you have a side-menu that's present throughout the app. The side-menu is the root of your navigation. It does not make much sense to be able to go back after re-routing via the root.
+
+Another useful option is `options = { ignoreBackRoute: true }`. It's useful when you don't want to update the routeStack with the current route after you've routed. For example:
+
+```js
+stack = ["/accounts"];
+Navigation.routeTo("/payments");
+stack = ["/accounts", "payments"];
+Navigation.routeTo("/settings", { ignoreBackRoute: true };
+stack = ["/accounts", "payments"];
+```
 
 #### `.routeBack(fallbackRoute)`
 
