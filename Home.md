@@ -1,1 +1,1 @@
-* Documentation can be found [here](https://github.com/davidvuong/ngNavigation/wiki/_documentation)*
+Documentation can be found [here](https://github.com/davidvuong/ngNavigation/wiki/_documentation).
