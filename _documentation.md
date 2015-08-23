@@ -67,7 +67,7 @@ Another useful option is `options = { ignoreBackRoute: true }`. It's useful when
 stack = ["/accounts"];
 Navigation.routeTo("/payments");
 stack = ["/accounts", "payments"];
-Navigation.routeTo("/settings", { ignoreBackRoute: true };
+Navigation.routeTo("/settings", { ignoreBackRoute: true });
 stack = ["/accounts", "payments"];
 ```
 
