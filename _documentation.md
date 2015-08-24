@@ -122,4 +122,4 @@ Returns the options object. These default options can be updated through the `.i
 
 ---
 
-*Please take a look at `ngNavigation/examples/` or read the source for more examples. ngNavigation is an incredibly simple service. There's not really much code at all.*
+*Please take a look at [ngNavigation/examples/](https://github.com/davidvuong/ngNavigation/tree/master/examples) or read the source for more examples. ngNavigation is an incredibly simple service. There's not really much code at all.*
